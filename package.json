@@ -1,0 +1,22 @@
+{
+  "name": "agent-subagent-patterns",
+  "version": "1.0.0",
+  "description": "All ways to trigger subagents in TypeScript — with analogies",
+  "type": "module",
+  "scripts": {
+    "01:phone-a-friend":    "tsx src/01-phone-a-friend.ts",
+    "02:assembly-line":     "tsx src/02-assembly-line.ts",
+    "03:research-team":     "tsx src/03-research-team.ts",
+    "04:corporate-hierarchy": "tsx src/04-corporate-hierarchy.ts",
+    "05:staffing-agency":   "tsx src/05-staffing-agency.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "latest",
+    "@anthropic-ai/sdk": "latest",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
